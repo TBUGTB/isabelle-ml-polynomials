@@ -1,0 +1,8 @@
+session "Isabelle_ML_Tutorial" = "HOL-Eisbach" +
+  options [document = false, document_output = "output", document_variants = "document"]
+  sessions
+    Diophantine_Universal_Pairs
+  theories [document = false]
+    Getting_Started
+    Compute_Degree
+    Poly_Degree_Minimal

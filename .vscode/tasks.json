@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Isabelle: Open current theory in jEdit",
+      "type": "shell",
+      "command": "isabelle",
+      "args": ["jedit", "${file}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Isabelle: Open in jEdit (prompt)",
+      "type": "shell",
+      "command": "isabelle",
+      "args": ["jedit", "${input:thyFile}"],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "thyFile",
+      "type": "promptString",
+      "description": "Path to .thy or ROOT file (relative to workspace root or absolute)",
+      "default": "isabelle/ROOT"
+    }
+  ]
+}

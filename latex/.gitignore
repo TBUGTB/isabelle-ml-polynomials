@@ -1,0 +1,22 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.pdf
+*.synctex.gz
+*.bbl
+*.blg
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.idx
+*.ind
+*.ilg
+*.nav
+*.snm
+*.vrb
+*.synctex(busy)
+
+isabelle_snippets/
